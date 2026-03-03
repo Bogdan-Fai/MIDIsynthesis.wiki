@@ -9,7 +9,7 @@ Returns information about surfing conditions at a specific beach ID, including t
 
 `surfreport/{beachId}`
 
-## HTTP method
+### HTTP method
 
 <span class="label label-primary">GET</span>
 
