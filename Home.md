@@ -3,10 +3,7 @@ Welcome to the MIDIsynthesis wiki!
 
 <img width="1040" height="382" alt="image" src="https://github.com/user-attachments/assets/f2ff844c-68f1-4b02-bab5-38c8368d3187" />
 
-
-Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
-
-`{beachId}` refers to the ID for the beach you want to look up. All Beach ID codes are available from our site.
+`nottingham-dataset` - это сборник из 1200 британских и американских народных мелодий (хорнпайп, джиги и т. д.), на которых будет обучаться модель.
 
 ## Endpoint definition
 
