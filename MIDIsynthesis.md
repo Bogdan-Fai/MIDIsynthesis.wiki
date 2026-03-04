@@ -12,19 +12,8 @@ Welcome to the MIDIsynthesis wiki!
 | Function | Parameters | Return | Description |
 |------------|--------------------|----------|-------------------------|
 | **tokenize_all** | `str midis_path` - путь к папке с .mid файлами датасета | None | Перебирает все .mid файлы в указанном расположении в поисках уникальных токенов, добавляя их в словарь |
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-#**Examples**
+
+#Examples
 <span class="label label-primary">GET</span>
 
 ```
