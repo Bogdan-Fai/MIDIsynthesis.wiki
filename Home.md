@@ -11,29 +11,15 @@ Welcome to the MIDIsynthesis wiki!
 ### Functions
 | function | Parameters | return | description |
 |------------|--------------------|----------|-------------------------|
-| tokenize_all | `str midis_path` - путь к папке с .mid файлами датасета | None | Перебирает все .mid файлы в указанном расположении в поисках уникальных токенов, добавляя их в словарь |
+| *tokenize_all* | `str midis_path` - путь к папке с .mid файлами датасета | None | Перебирает все .mid файлы в указанном расположении в поисках уникальных токенов, добавляя их в словарь |
 
-`surfreport/{beachId}`
-
-## HTTP method
 
 <span class="label label-primary">GET</span>
-
-## Parameters
-
-| Parameter | Description | Data Type |
-|-----------|------|----------|
-| days | *Optional*. The number of days to include in the response. Default is 3. | integer |
-| time | *Optional*. If you include the time, then only the current hour will be returned in the response.| integer. Unix format (ms since 1970) in UTC. |
-
-## Sample request
 
 ```
 curl -I -X GET
 "https://api.openweathermap.org/data/2.5/surfreport?zip=95050&appid=fd4698c940c6d1da602a70ac34f0b147&units=imperial&days=2"
 ```
-
-## Sample response
 
 ```json
 {
